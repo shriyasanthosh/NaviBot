@@ -1,6 +1,6 @@
 {
     "manifest_version": 3,
-    "name": "InteractGen Voice Tour",
+    "name": "Guidex",
     "version": "1.0.0",
     "action": {
         "default_title": "Start Tour"

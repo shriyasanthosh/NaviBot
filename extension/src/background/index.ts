@@ -22,4 +22,4 @@ chrome.runtime.onMessage.addListener((message: any, sender: chrome.runtime.Messa
     return true;
 });
 
-console.log("InteractGen Background Worker Loaded");
+console.log("Guidex Background Worker Loaded");

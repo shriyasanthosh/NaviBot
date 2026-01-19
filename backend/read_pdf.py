@@ -14,7 +14,7 @@ def extract_text(pdf_path):
 if __name__ == "__main__":
     import sys
     # Hardcoded path for this specific task
-    path = r"c:\Users\Aravindh\OneDrive\Documents\Voice-Guided-Tour-InteractGen\InteractGen-Nextsteps.pdf"
+    path = r"c:\Users\Aravindh\OneDrive\Documents\Voice-Guided-Tour-Guidex\Guidex-Nextsteps.pdf"
     text = extract_text(path)
     with open("pdf_content.txt", "w", encoding="utf-8") as f:
         f.write(text)

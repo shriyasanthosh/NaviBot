@@ -156,7 +156,7 @@ shape.
 React
  
 bundle.
-   *  Add  `background.service_worker`  (optional)  and  `action`  (popup  button).   *  `content_script.js`  —  **(create)**  or  built  bundle:     *  Inject  the  React  app  or  mount  `TourOverlay`  into  the  DOM.    *  Provide  a  small  bootstrap  that  inserts  a  container  `<div  id="interactgen-root"></div>`  and  
+   *  Add  `background.service_worker`  (optional)  and  `action`  (popup  button).   *  `content_script.js`  —  **(create)**  or  built  bundle:     *  Inject  the  React  app  or  mount  `TourOverlay`  into  the  DOM.    *  Provide  a  small  bootstrap  that  inserts  a  container  `<div  id="guidex-root"></div>`  and  
 mounts
  
 React.

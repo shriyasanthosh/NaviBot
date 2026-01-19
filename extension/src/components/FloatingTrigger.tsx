@@ -9,7 +9,7 @@ interface FloatingTriggerProps {
 const FloatingTrigger: React.FC<FloatingTriggerProps> = ({ onClick }) => {
     return (
         <motion.button
-            layoutId="interactgen-container"
+            layoutId="guidex-container"
             onClick={onClick}
             initial={{ scale: 0, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}

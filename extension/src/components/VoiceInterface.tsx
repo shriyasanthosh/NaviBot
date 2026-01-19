@@ -272,7 +272,7 @@ const VoiceInterface: React.FC<VoiceInterfaceProps> = ({ onClose }) => {
 
     return (
         <motion.div
-            layoutId="interactgen-container"
+            layoutId="guidex-container"
             initial={{ borderRadius: '28px', width: '56px', height: '56px' }}
             animate={{ width: '350px', height: showChat ? '500px' : '400px', borderRadius: '24px' }}
             exit={{ width: '56px', height: '56px', borderRadius: '50%' }}
@@ -293,7 +293,7 @@ const VoiceInterface: React.FC<VoiceInterfaceProps> = ({ onClose }) => {
             {/* Header */}
             <div style={{ padding: '16px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                    <span style={{ fontWeight: 600, fontSize: '14px', color: '#111' }}>InteractGen</span>
+                    <span style={{ fontWeight: 600, fontSize: '14px', color: '#111' }}>Guidex</span>
                 </div>
                 <button onClick={onClose} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#666' }}>
                     <X size={18} />

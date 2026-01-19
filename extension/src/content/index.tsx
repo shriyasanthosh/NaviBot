@@ -3,7 +3,7 @@ import ReactDOM from 'react-dom/client';
 import FloatingInterface from '../components/FloatingInterface';
 // import '../index.css'; // We will handle styles within Shadow DOM or import explicitly if needed
 
-const rootId = 'interactgen-tour-root';
+const rootId = 'guidex-tour-root';
 
 function inject() {
     if (document.getElementById(rootId)) return;

@@ -266,7 +266,7 @@ const TourOverlay: React.FC = () => {
                 borderTopLeftRadius: '12px',
                 borderTopRightRadius: '12px'
             }}>
-                <h3 style={{ margin: 0, fontSize: '16px', fontWeight: 600 }}>InteractGen</h3>
+                <h3 style={{ margin: 0, fontSize: '16px', fontWeight: 600 }}>Guidex</h3>
                 <span style={{ fontSize: '12px', color: '#666' }}>{status}</span>
             </div>
 
